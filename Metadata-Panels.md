@@ -1,6 +1,7 @@
 The plugin comes with two metadata panels for viewing / editing the aircraft metadata
 
-## Basic
+## Aircraft Metadata
 ![basic panel](https://github.com/aviationphoto/AircraftMetadata-Lightroom-Plugin/blob/master/images/MetadataTagsetBasic.png)
 
-## Extended
+## Aircraft Metadata extended
+![extended panel](https://github.com/aviationphoto/AircraftMetadata-Lightroom-Plugin/blob/master/images/MetadataTagsetExtended.png)
