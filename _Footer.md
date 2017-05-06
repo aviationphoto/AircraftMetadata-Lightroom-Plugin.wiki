@@ -1,1 +1,1 @@
-LR Aircraft Metadata is a plugin for storing and handling Aircraft Metadata in your Lightroom catalog.
+LR Aircraft Metadata is free software under the GNU General Public License 
