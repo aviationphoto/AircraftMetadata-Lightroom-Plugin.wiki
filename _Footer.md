@@ -1,1 +1,1 @@
-LR Aircraft Metadata is free software under the GNU General Public License 
+LR Aircraft Metadata is free software under the [GNU General Public License](https://github.com/aviationphoto/AircraftMetadata-Lightroom-Plugin/blob/master/LICENSE)
