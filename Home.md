@@ -1,3 +1,3 @@
 # What is LR Aircraft Metadata?
 LR Aircraft Metadata is a plugin for storing and handling Aircraft Metadata in your Lightroom catalog.
-![](https://github.com/aviationphoto/AircraftMetadata-Lightroom-Plugin/blob/master/images/metadata_panel.png)
+![](https://github.com/aviationphoto/AircraftMetadata-Lightroom-Plugin/blob/master/images/MetadataTagsetBasic.png)
