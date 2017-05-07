@@ -13,3 +13,5 @@
 [[View and edit metadata]]
 
 [[Filter and search metadata]]
+
+[[Metadata fields]]
