@@ -6,6 +6,8 @@
 
 # Usage
 
+[[Retrieve metadata]]
+
 [[View and edit metadata]]
 
 [[Filter and search metadata]]
