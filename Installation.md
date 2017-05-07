@@ -1,4 +1,10 @@
-:warning: It is highly recommended to backup your catalog before using LR Aircraft Metadata.
+# Requirements
+* Lightroom 6/CC
+
+# Installation
+:warning: **It is highly recommended to backup your catalog before using LR Aircraft Metadata.**
+
+Installing is quite straightforward by using Lightrooms default procedure.
 
 * Download the [latest release at GitHub](https://github.com/aviationphoto/AircraftMetadata-Lightroom-Plugin/releases/latest)
 * Unzip the downloaded archive
