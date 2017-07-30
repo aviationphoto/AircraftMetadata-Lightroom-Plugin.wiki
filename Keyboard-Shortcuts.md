@@ -1,4 +1,4 @@
-# Mac
+# Creating keyboard shortcuts on MacOS
 1. Open the **Apple –> System Preferences** menu item
 1. Open the **Keyboard** item in the hardware row
 1. Click **Keyboard Shortcuts** if the tab isn’t already selected
