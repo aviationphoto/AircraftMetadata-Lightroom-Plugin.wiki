@@ -15,3 +15,5 @@
 [[Filter and search metadata]]
 
 [[Metadata fields]]
+
+[[Keyboard Shortcuts]]
