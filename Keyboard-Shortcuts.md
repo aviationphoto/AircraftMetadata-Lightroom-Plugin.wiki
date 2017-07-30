@@ -12,7 +12,8 @@ Important: Make sure you prefix the menu item with the three spaces Lightroom us
 1. Click in the **Keyboard Shortcut** field and press the keyboard shortcut you want to associate with this menu item
 1. Click **Add** and you now have direct keyboard access to the menu item!
 
-## Shortcuts
+## Suggested shortcuts
+You can define any shortcut you like - I use this:
 * ^L - Lookup Aircraft Metadata
 * ^U - Update Aircraft URL
 * ^W - Write Aircraft Metadata to Title
